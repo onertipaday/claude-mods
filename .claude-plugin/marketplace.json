@@ -1,0 +1,11 @@
+{
+  "name": "claude-mods",
+  "owner": { "name": "onertipaday" },
+  "plugins": [
+    {
+      "name": "eng-coach",
+      "source": "./eng-coach",
+      "description": "English coach: a corrected version of each English prompt as a word diff above the prompt, with stats, a mistake notebook and review drills. Haiku side call; /eng off costs zero tokens."
+    }
+  ]
+}

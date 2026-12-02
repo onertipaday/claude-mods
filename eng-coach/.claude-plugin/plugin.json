@@ -1,0 +1,6 @@
+{
+  "name": "eng-coach",
+  "version": "0.1.0",
+  "description": "Shows a corrected English version of each prompt you type, as a word diff above the prompt. Haiku side call, zero main-context tokens; /eng off stops it entirely.",
+  "types": "./types/index.d.ts"
+}
